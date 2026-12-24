@@ -25,8 +25,6 @@
 <img src="./assets/v11/heading-contrib.svg" alt="Contributions" width="100%">
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Flandern1211/Flandern1211/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Flandern1211/Flandern1211/output/github-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Flandern1211/Flandern1211/output/github-snake.svg" width="100%" />
 </picture>
 </div>
